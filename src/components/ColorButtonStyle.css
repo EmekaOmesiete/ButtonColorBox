@@ -1,0 +1,26 @@
+.Container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+    height: 60vh;
+    /* background-color: aqua; */
+}
+.Btn_Container{
+    display: flex;
+    gap: 15px;
+}
+button {
+    padding: 10px 20px;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 5px;
+}
+.color_Box {
+    margin-top: 20px;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
